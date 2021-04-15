@@ -1,0 +1,1 @@
+Go back to the [wiki home page](https://github.com/WhenLifeHandsYouLemons/Custom-Text-Editor/wiki).
